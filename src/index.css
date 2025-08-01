@@ -1,0 +1,216 @@
+/* Reset & global box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Full-height layout */
+html, body, #root {
+  height: 100%;
+}
+
+/* Base font and background */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* DIGECUR-inspired gradient utilities */
+.bg-digecur-gradient {
+  background: linear-gradient(135deg, rgba(0,83,155,1) 0%, rgba(0,107,183,1) 100%);
+}
+
+/* Keyframe animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Utility classes for using animations */
+.animate-fade-in-down {
+  animation: fadeInDown 0.8s ease forwards;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+.animate-slide-in-up {
+  animation: slideInUp 0.8s ease forwards;
+}
+
+
+/* Keyframes */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Utility */
+.animate-slide-in-up {
+  opacity: 0;
+  animation: slideInUp 0.6s ease forwards;
+}
+
+
+/* Paleta DIGECUR */
+.bg-digecur-gradient {
+  background: linear-gradient(135deg, #00539B 0%, #0073B7 100%);
+  color: #fff;
+}
+
+/* Animaciones */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-down { animation: fadeInDown 0.6s ease-out; }
+.animate-fade-in-up   { animation: fadeInUp   0.6s ease-out; }
+.animate-slide-in-up  { animation: slideInUp  0.6s ease-out; }
+
+/* al final de tu index.css */
+.animate-slide-in-up {
+  opacity: 0;
+  animation: slideInUp 0.6s ease forwards;
+}
+
+
+/* index.css */
+/* ... (tus keyframes previos) ... */
+.animate-fade-in-down { animation: fadeInDown 0.6s ease-out forwards; }
+.animate-fade-in-up   { animation: fadeInUp 0.6s ease-out forwards; }
+.animate-slide-in-up  { animation: slideInUp 0.6s ease-out forwards; }
+.bg-digecur-gradient  { background: linear-gradient(135deg, #00539B 0%, #0073B7 100%); }
+
+
+/* src/components/thread/CommentItem.css */
+
+/* src/components/thread/CommentItem.css */
+
+.comment-item {
+  background: #fff;
+  border: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.comment-item:hover {
+  background: #f1f5f9;
+  transform: translateY(-2px);
+}
+.avatar-hover {
+  transition: transform 0.2s ease;
+}
+.avatar-hover:hover {
+  transform: scale(1.1);
+}
+.comment-author-name:hover {
+  text-decoration: underline;
+}
+
+
+/* src/pages/community/CommunityPage.css */
+.sidebar-card {
+  border: none;
+  overflow: hidden;
+  animation-duration: 0.8s;
+}
+
+.header-card {
+  border: none;
+  animation-duration: 0.8s;
+}
+
+.participants-list a.participant-link {
+  margin-right: 0.5rem;
+  transition: transform 0.2s ease;
+}
+.participants-list a.participant-link:hover {
+  transform: scale(1.1);
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-down {
+  animation-name: fadeInDown;
+  animation-fill-mode: both;
+}
+.animate-fade-in-up {
+  animation-name: fadeInUp;
+  animation-fill-mode: both;
+}
+.animate-slide-in-up {
+  animation-name: slideInUp;
+  animation-fill-mode: both;
+}
+
+.delay {
+  /* placeholder class for thread skeletons */
+}
+
+
+.d-lg-none.fixed-bottom.nav {
+  padding: 0;
+  margin: 0;
+}
+
+/* index.css o tu archivo global */
+.mobile-nav {
+  margin: 0 !important;
+  padding: 0 !important;
+}
